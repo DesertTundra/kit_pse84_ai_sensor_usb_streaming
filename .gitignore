@@ -150,3 +150,9 @@ Thumbs.db:encryptable
 ehthumbs.db
 ehthumbs_vista.db
 [Dd]esktop.ini
+
+# Veneer from s/nsc transition - likely a bug
+proj_cm33_s/nsc_veneer.o
+
+# Search files
+.clangd
